@@ -1,0 +1,12 @@
+# Taylor Swift Song Picker - Requirements
+# 
+# Esta aplicación usa solo librerías estándar de Python.
+# No se requieren dependencias externas.
+#
+# Python >= 3.8 requerido
+# Tkinter viene incluido con la instalación estándar de Python
+
+# Dependencias de desarrollo (opcionales)
+# pytest>=7.0.0       # Para tests
+# black>=22.0.0       # Para formateo de código
+# mypy>=0.900         # Para type checking
